@@ -12,7 +12,7 @@
     </header>
 
     <div class="navlayout">
-    <nav>
+    <nav aria-label="Primary navigation">
         <ul>
             <li><a href="#aboutme">About Me</a></li>
             <li><a href="#projects">Projects</a></li>
@@ -22,20 +22,32 @@
     </nav>
 
     <main>
-        <section id="aboutme">
-            <p>Hi, I am Naren, a Mechanical Engineering Student skilled in mechanical design, manufacturing, and hands-on engineering. Proficient
-            in 3D Design and CAD Modeling, with a practical exposure to CNC Machining, 3D printing, and product prototyping.
-            Passionate about design-driven engineering with a strong foundation in both technical and collaborative
-            environments. Seeking opportunities to apply technical skills and contribute to innovative mechanical design and
-            manufacturing projects. </p>
+        <section id="aboutme" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
 
-            <p>
-            I have worked on projects and took part in research in the field of material mechanics and improvement, looking to build more 
-            reliable and sustainable products. I am also passionate about accessibility engineering, 
-            and have worked on projects to make the built environment more accessible for all. 
-            I am always looking for new opportunities to learn and grow as an engineer, and I am excited to see where my career takes me.
-            </p>
-            
+            <div class="about-top">
+                <img src="profile_pic.jpg" alt="Portrait of Naren" class="about-photo">
+                <div class="about-name">
+                    <p class="about-subtitle"><strong>Mechanical Engineering Student</strong><br>Arizona State University</p>
+                </div>
+            </div>
+
+            <div class="about-cards">
+                <article class="about-card">
+                    <h3 class="about-label">Who I am</h3>
+                    <p>I’m a mechanical engineering student at Arizona State University, pursuing a business minor. I’m interested in thoughtful product design, accessible environments, and engineering solutions with practical impact.</p>
+                </article>
+
+                <article class="about-card">
+                    <h3 class="about-label">What I do</h3>
+                    <p>I work across CAD, prototyping, and manufacturing, and contribute to research on the structural reliability of silicon–perovskite solar cells using finite element analysis.</p>
+                </article>
+
+                <article class="about-card">
+                    <h3 class="about-label">My interests</h3>
+                    <p>My interests include accessibility engineering, inclusive design, sustainable energy, and building reliable products through careful analysis and hands-on iteration.</p>
+                </article>
+            </div>
         </section>
 
         <section id="projects">
@@ -45,32 +57,29 @@
                 <div class="tl-entry">
                     <div class="card">
                         <h3>3D Tactile Maps</h3>
-                        <h4><i>ASU-EPICS Project</i></h4>
-                        <p>Led the design and prototyping of a 3D tactile navigation system for visually impaired users,
-                            on ASU's Tempe campus - bridging accesiblity engineering with real community impact. 
-                        </p>
+                        <p class="card-meta">ASU EPICS Project</p>
+                        <p>Led the design and prototyping of a 3D tactile navigation system for visually impaired users on ASU’s Tempe campus, bringing accessibility engineering to a real community need.</p>
                         <ul>
-                            <li>Partnered with ASU SAILS and the ADA Accesiblity Coordinator to identify real navigattion pain points faced by visually impaired individuals on campus.</li>
-                            <li> Mapped the entire ASU Tempe campus at a 1000:1 scale, modelling all buildings and pathways in SolidWorks. </li>
-                            <li>Designed a LEGO-Style modular 3D printed tiles with braille overlays - making the system scalable, repairable and easy to update.</li>
-                            <li>Led a 6-Member cross-functional Team through ideation, prototyping, and stakeholder presentations. </li>
+                            <li><strong>Community research:</strong> Partnered with ASU SAILS and the ADA Accessibility Coordinator to identify navigation challenges faced by visually impaired people on campus.</li>
+                            <li><strong>Campus mapping:</strong> Modeled ASU’s Tempe campus at a 1,000:1 scale, including buildings and pathways in SolidWorks.</li>
+                            <li><strong>Modular design:</strong> Designed 3D-printed, LEGO-style tiles with Braille overlays to make the system scalable, repairable, and easy to update.</li>
+                            <li><strong>Team leadership:</strong> Led a six-member, cross-functional team through ideation, prototyping, and stakeholder presentations.</li>
                         </ul>
-
-                        </div>
+                    </div>
                 </div>
 
                 <div class="tl-entry">
                     <div class="card">
                         <h3>Gearbox Design</h3>
-                        <h4><i>MEE342-Principles of Mechanical Design</i></h4>
+                        <p class="card-meta">MEE 342 · Principles of Mechanical Design</p>
                         <p>Designed and built a custom gearbox for a windmill application, optimizing gear ratios and materials to improve performance and durability.</p>
                     </div>
                 </div>
 
                 <div class="tl-entry">
                     <div class="card">
-                        <h3>BioMass Powered Vacuum Generator</h3>
-                        <h4><i>ASU - EPICS Project</i></h4>
+                        <h3>Biomass-Powered Vacuum Generator</h3>
+                        <p class="card-meta">ASU EPICS Project</p>
                         <p>Engineered a biofuel-powered vacuum generator for use in remote areas, focusing on efficiency and sustainability.</p>
                     </div>
                 </div>
@@ -83,19 +92,32 @@
             <div class="timeline">
                 <div class="tl-entry">
                     <div class="card">
+                        <h3>Undergraduate Research Assistant</h3>
+                        <p class="card-meta">Rolston Labs · Arizona State University</p>
+                        <span class="entry-date">May 2026 – Present</span>
+                        <p><strong>Research focus:</strong> Working with Professor Nicholas Rolston and a PhD mentor to study the structural reliability of tandem solar cells made with silicon and perovskite layers.</p>
+                        <p><strong>Methods:</strong> Using finite element analysis in ANSYS and Abaqus to model stress across smooth and rough silicon–perovskite interfaces during thermal cycling from 85°C to −40°C.</p>
+                        <p><strong>Validation:</strong> Comparing simulation results with Classical Lamination Theory and Stoney’s equation. Experimental validation is planned for the next phase.</p>
+
+                    </div>
+                </div>
+                <div class="tl-entry">
+                    <div class="card">
                         <h3>Undergraduate Teaching Assistant</h3>
-                        <h4>Arizona State University</h4>
-                        <span>Jan 2026 – Present</span>
-                        <p>Assisting in teaching undergraduate courses, providing support to students, and facilitating learning activities. Responsibilities include grading assignments, leading discussion sections, and offering office hours for student assistance.</p>
+                        <p class="card-meta">Arizona State University</p>
+                        <span class="entry-date">Jan 2026 – Present</span>
+                        <p><strong>Teaching support:</strong> Assisted students in MAE 201 (Engineering Statics) and MAE 214 (Computer-Aided Design) during lectures, recitations, and office hours.</p>
+                        <p><strong>Course support:</strong> Graded MAE 214 assignments and projects, and helped students with SolidWorks, CAD workflows, assembly design, and troubleshooting.</p>
                     </div>
                 </div>
                 
                 <div class="tl-entry">
                     <div class="card">
                         <h3>Manufacturing Field Experience Intern</h3>
-                        <h4>UniJet Pneumatics Private Limited, Coimbatore, India</h4>
-                        <span>April 2022 – May 2022</span>
-                        <p>Gained hands-on experience in manufacturing processes, quality control, and supply chain management. Contributed to process optimization and efficiency improvements.</p>
+                        <p class="card-meta">UniJet Pneumatics Private Limited · Coimbatore, India</p>
+                        <span class="entry-date">April 2022 – May 2022</span>
+                        <p><strong>Manufacturing experience:</strong> Operated CNC and VMC machines to produce components for vacuum conveyors and pneumatic systems.</p>
+                        <p><strong>Production exposure:</strong> Observed shop-floor workflows and learned about production processes and quality control for precision industrial components.</p>
                     </div>
                 </div>
             </div>
@@ -107,14 +129,60 @@
             <div class="entry">
                 <h3>B.S.E, Mechanical Engineering; Business minor</h3>
                 <h4>Arizona State University</h4>
-                <span>2023-2027</span>
+                <span class="entry-date">2023–2027</span>
                 <p>Dean's List - Fall 2025, Spring 2026</p>
             </div>
 
             <div class="entry">
                 <h3>High School Diploma Equivalent (Higher Secondary Certificate)</h3>
                 <h4>SSVM World School, Coimbatore, India</h4>
-                <span>2019-2023</span>
+                <span class="entry-date">2019–2023</span>
+            </div>
+
+            <div class="edu-extra">
+                <span class="section-label">Relevant Coursework</span>
+                <div class="tags">
+                    <span class="tag">Engineering Statics</span>
+                    <span class="tag">Computer-Aided Design</span>
+                    <span class="tag">Mechanical Design</span>
+                    <span class="tag">Fluid Mechanics</span>
+                    <span class="tag">Heat Transfer</span>
+                    <span class="tag">Dynamics</span>
+                </div>
+            </div>
+
+            <div class="edu-extra">
+                <span class="section-label">Technical Skills</span>
+                <div class="tags">
+                    <span class="tag">SolidWorks</span>
+                    <span class="tag">ANSYS</span>
+                    <span class="tag">Abaqus</span>
+                    <span class="tag">MATLAB</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Microsoft Office Suite</span>
+                </div>
+            </div>
+
+            <div class="edu-extra">
+                <h3 class="section-label">Certifications</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-name">Certified SolidWorks Associate (CSWA)</div>
+                        <div class="cert-org">Dassault Systèmes</div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-name">Additive Manufacturing Specialization</div>
+                        <div class="cert-org">AZNext · Coursera</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="edu-extra">
+                <h3 class="section-label">Activities</h3>
+                <div class="activity">
+                    <div class="act-name">American Society of Mechanical Engineers (ASME) — ASU Chapter</div>
+                    <div class="act-date">Jan 2025 – Present</div>
+                </div>
             </div>
         </section>
     </main>
